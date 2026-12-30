@@ -656,6 +656,13 @@ area_data = {
         "rent_range": "₹10,000 - ₹25,000/month",
         "growth": "High",
         "summary": "Ajmer Road is a growth corridor with plot and investment demand."
+    },
+    "Vidhani": {
+        "best_for": "Budget buyers, plots, Sitapura commuters",
+        "avg_price": "₹2,200 - ₹3,900/sq.ft.",
+        "rent_range": "₹7,000 - ₹18,000/month",
+        "growth": "High",
+        "summary": "Vidhani is an emerging affordable corridor near Sitapura and Ring Road."
     }
 }
 
@@ -803,7 +810,8 @@ if active_page == "Home":
                 "Mansarovar",
                 "Vaishali Nagar",
                 "C-Scheme",
-                "Ajmer Road"
+                "Ajmer Road",
+                "Vidhani"
             ],
             key="home_location"
         )
@@ -928,7 +936,7 @@ elif active_page == "Buy Properties":
     with col1:
         location_filter = st.selectbox(
             "Location",
-            ["All", "Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road"],
+            ["All", "Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road", "Vidhani"],
             key="buy_location"
         )
 
@@ -986,7 +994,7 @@ elif active_page == "Rent / PG":
     with col1:
         location_filter = st.selectbox(
             "Location",
-            ["All", "Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road"],
+            ["All", "Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road", "Vidhani"],
             key="rent_location"
         )
 
@@ -1176,8 +1184,8 @@ elif active_page == "Best Fit Calculator":
 
         location = st.selectbox(
             "Preferred Location",
-            ["Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road"],
-            index=["Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road"].index(
+            ["Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road", "Vidhani"],
+            index=["Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road", "Vidhani"].index(
                 st.session_state.get("fit_location_pref", "Jagatpura")
             ),
             key="fit_location"
@@ -1282,7 +1290,7 @@ elif active_page == "Sell / Rent Your Property":
 
     listing_type = st.selectbox("Listing Type", ["Owner", "Broker", "Builder"], key="listing_type")
     purpose = st.selectbox("Purpose", ["Sell", "Rent"], key="submit_purpose")
-    location = st.selectbox("Location", ["Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road"], key="submit_location")
+    location = st.selectbox("Location", ["Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road", "Vidhani"], key="submit_location")
 
     expected_price = st.number_input("Expected Price / Rent", min_value=1000, value=5000000, key="submit_price")
     bedrooms = st.slider("Bedrooms", 0, 6, 2, key="submit_bedrooms")
@@ -1470,7 +1478,7 @@ elif active_page == "AI Valuation":
         user_type = st.selectbox("User Type", ["Student", "Family", "Investor", "Working Professional"], key="ai_user_type")
         priority = st.selectbox("Priority", ["Value", "Safety", "Facilities", "Future Growth", "Lifestyle"], key="ai_priority")
 
-        location = st.selectbox("Location", ["Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road"], key="ai_location")
+        location = st.selectbox("Location", ["Jagatpura", "Malviya Nagar", "Mansarovar", "Vaishali Nagar", "C-Scheme", "Ajmer Road", "Vidhani"], key="ai_location")
 
         sqft = st.number_input("Square Feet", min_value=500, max_value=10000, value=1500, key="ai_sqft")
         bedrooms = st.slider("Bedrooms", 0, 10, 3, key="ai_bedrooms")

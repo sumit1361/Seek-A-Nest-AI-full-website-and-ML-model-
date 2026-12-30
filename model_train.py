@@ -11,7 +11,8 @@ locations = [
     "Mansarovar",
     "Vaishali Nagar",
     "C-Scheme",
-    "Ajmer Road"
+    "Ajmer Road",
+    "Vidhani"
 ]
 
 furnishings = [
@@ -30,6 +31,15 @@ base_prices = {
     "C-Scheme": 10500,
     "Ajmer Road": 3600
 }
+
+# Integrate average price per sq. ft. from jaipur_housing_prices.csv
+price_df = pd.read_csv("jaipur_housing_prices.csv")
+dataset_avg_prices = (
+    price_df.groupby("locality")["avg_price_per_sqft_inr"]
+    .mean()
+    .to_dict()
+)
+base_prices.update(dataset_avg_prices)
 
 for location in locations:
     for sqft in [800, 1050, 1250, 1500, 1800, 2200, 2600]:

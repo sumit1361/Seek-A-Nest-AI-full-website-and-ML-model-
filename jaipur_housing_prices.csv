@@ -1,0 +1,11 @@
+locality,property_type,unit,min_price_inr,max_price_inr,avg_price_inr,avg_price_per_sqft_inr
+Jagatpura,Apartment / Flat,per sq. ft.,4300,6000,5225,5225
+Jagatpura,Builder Floor,per sq. ft.,3000,5500,3800,3800
+Jagatpura,Independent House / Villa,per sq. ft.,4500,4800,4650,4650
+Jagatpura,Residential Plot,per sq. yd.,35000,75000,55000,6111
+Vaishali Nagar,Apartment / Flat,per sq. ft.,5200,6300,5750,5750
+Vaishali Nagar,Builder Floor,per sq. ft.,3900,5500,4700,4700
+Vaishali Nagar,Independent House / Villa,per sq. ft.,7500,9000,8250,8250
+Vaishali Nagar,Residential Plot,per sq. yd.,55000,75000,65000,7222
+Vidhani,Apartment / Flat,per sq. ft.,2200,2700,2465,2465
+Vidhani,Residential Plot,per sq. yd.,25000,45000,35000,3889
